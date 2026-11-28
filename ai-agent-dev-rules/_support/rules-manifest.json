@@ -116,7 +116,7 @@
                                        "An implementation plan is started or resumed.",
                                        "Public behavior or workflow changes require documentation."
                                    ],
-                      "estimatedWords":  1364
+                      "estimatedWords":  1390
                   },
                   {
                       "id":  "QUALITY-STRUCTURE-REFACTORING",
@@ -134,7 +134,7 @@
                                        "Reusable cross-app or cross-platform capability interfaces are planned or changed.",
                                        "Refactoring task."
                                    ],
-                      "estimatedWords":  654
+                      "estimatedWords":  741
                   },
                   {
                       "id":  "QUALITY-TESTING",

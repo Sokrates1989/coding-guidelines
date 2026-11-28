@@ -6,7 +6,7 @@
 **Required pages:** `CORE-OPERATING-CONTRACT`, `CORE-VALIDATION-COMPLETION`  
 **Overrides:** None.  
 **Ruleset version:** `2.10.0`.  
-**Updated:** `2026-09-26`.  
+**Updated:** `2026-11-28`.  
 **Root router:** [../../ai-agent-dev-rules.md](../../ai-agent-dev-rules.md).
 
 ## Source of truth
@@ -128,9 +128,9 @@ on the task independently of the model that wrote the plan.
 
 Before implementation, including delegation or any side effects, compare the
 executor's actual model **and** reasoning level with the recommendation for the
-current scope. Use trusted session metadata or the operator's identification
-of the active selection. A catalog establishes available choices only. Recheck
-on handoff, model or effort changes, and transitions to a differently rated
+current scope. Read model and effort from current session or host turn
+metadata. Catalogs and saved defaults do not identify the active selection. Recheck
+after handoffs, selection changes, and transitions to a differently rated
 milestone. For an older plan with missing or obsolete guidance, derive and
 report a current recommendation before executing and record it with the plan.
 
@@ -143,10 +143,12 @@ report a current recommendation before executing and record it with the plan.
 A severe mismatch can mean insufficient capability or materially excessive
 resource use, such as a lightweight low-effort executor assigned high-risk
 authorization design, or a flagship at its highest effort assigned a simple,
-low-risk change. Assess an unlisted pair against the plan's rationale. When
-missing model or effort information could change the decision, obtain the
-missing selection before executing. Preserve the stated range and report any
-explicit override in the execution summary.
+low-risk change. Assess an unlisted pair against the plan's rationale.
+If metadata remains unavailable, report which fields could be verified.
+Proceed with a **Model fit warning** when the verified information supports
+safe execution. If the uncertainty could conceal a severe mismatch, hold
+the affected work and report the suitable selection. Do not ask the operator
+to identify their current selection. Report any explicit override.
 
 ## Required updates
 
