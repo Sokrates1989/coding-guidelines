@@ -5,7 +5,7 @@ b30f929f5ace01ade2b99ae752cc4d343b7bdc9487d7ac8467c6013a34425a8b  ai-agent-dev-r
 a7725dcdf8452c981c196fb21f9ef0e4e98c1b1fc04cfe1ebb298f302068bd3f  ai-agent-dev-rules/_support/llms.txt
 ad5910f3bf887f9dd6f7e6ff60380930a4ef6b187bc9badd5fef58240a65546f  ai-agent-dev-rules/_support/migration-map.md
 4f12832b0a53b3249cc73cc92babaa1331e7456a417ca7141c674fb9f62234fc  ai-agent-dev-rules/_support/README.md
-c0702a64e00ebd358c931fb302e5e02ad99c46066820cc6d0a9e5d7dcf14ed2e  ai-agent-dev-rules/_support/rules-manifest.json
+881c6d100f92a8aab387bcb51bb8ed9e3e08cb60814865d60ffc6d5c0c57fdc1  ai-agent-dev-rules/_support/rules-manifest.json
 353ee0ad2621dd471ebcc28f976ea780f6805091fd2b8809d5553e53544a5a61  ai-agent-dev-rules/_support/validation/validate-ruleset.py
 db475f18040ff49004d9f98b91e558b5666cf814263f6b9c5d5a94c9411ec6a5  ai-agent-dev-rules/code-quality/dependencies-and-compatibility.md
 bc37c2ef2a92412c5212e5e3d208e9fa5a418de1a0b9f838bf410f27233aac8d  ai-agent-dev-rules/code-quality/localization.md
@@ -48,6 +48,6 @@ ccfe79e277e32a0d73b882a86a3f610437ce76d69ab0c372d8dc99aa92b0a5ae  ai-agent-dev-r
 82e3b2b0d78947a4b4eb77eb0275c0fb8099321698324eb1324fc02b05e1a279  ai-agent-dev-rules/workflows/database-migrations.md
 47b9e05e8c6c177f44c2ea1daea22b347476da7947b2ffc45b909e072c03ec30  ai-agent-dev-rules/workflows/git-commit-messages.md
 e7841074d127382ade7c6e9cc5ac03f34eb04aac81aac3d4f23ac960e6ce1a25  ai-agent-dev-rules/workflows/interactive-editor-selection.md
-eaf9bafed7af0c06deae2aa1e4950c9209f9d9ed10400a0f92d313771e02994a  ai-agent-dev-rules/workflows/semantic-versioning.md
+23a2596723a06782327c2f5820a6f0e94af4924c1af14d060ae9d2ac10dd0bf9  ai-agent-dev-rules/workflows/semantic-versioning.md
 51bc707b67be03c9605d5561d7c2bd27a3fdedc5a50269aa0c8fa9fb45b8db92  README.md
 a5cbf3621b10b652efb4f49f22736dec905056daa80be299ea05600ec600768f  docs/human-agent-setup.md

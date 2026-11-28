@@ -538,7 +538,7 @@
                       "loadWhen":  [
                                        "A tool, application, package, release, installer, artifact, tag, or commit-message version is selected, changed, reviewed, or reported."
                                    ],
-                      "estimatedWords":  812
+                      "estimatedWords":  911
                   },
                   {
                       "id":  "WORKFLOW-INTERACTIVE-EDITORS",

@@ -6,7 +6,7 @@
 **Required pages:** `CORE-OPERATING-CONTRACT`, `CORE-CHANGE-SAFETY`, `CORE-VALIDATION-COMPLETION`, `QUALITY-DEPENDENCIES-COMPATIBILITY`  
 **Overrides:** None.  
 **Ruleset version:** `2.10.0`.  
-**Updated:** `2026-08-26`.  
+**Updated:** `2026-11-28`.  
 **Root router:** [../../ai-agent-dev-rules.md](../../ai-agent-dev-rules.md).
 
 ## Decide whether a bump is required
@@ -55,15 +55,17 @@ Reset `PATCH` to zero even when its prior value has multiple digits.
 
 ### Major
 
-Increment `MAJOR` only when the operator explicitly requests that major version or when repository evidence makes a backward-incompatible released contract unmistakable. Examples include removing or incompatibly changing supported APIs, commands, configuration, protocols, persisted formats, or required user workflows without a compatibility path.
+The agent MUST obtain explicit developer or maintainer confirmation before applying any `MAJOR` bump, including for an unmistakably breaking change. An explicit request for the major bump or its target version satisfies this requirement. Approval of implementation or release work must explicitly include the major bump to authorize it.
+
+When evidence shows a backward-incompatible released contract, propose a major bump. Examples include removing or incompatibly changing supported APIs, commands, configuration, protocols, persisted formats, or required user workflows without a compatibility path. If confirmation is pending, explain the compatibility impact, provide the current and proposed versions, and wait before changing version metadata or building artifacts for the proposed major version. Continue independent implementation and validation where possible.
 
 A large feature, extensive refactor, important release, changed file count, or minor/patch value reaching `9` or `99` is not a major-version reason. Reset `MINOR` and `PATCH` to zero after a major bump.
 
-## Automatic decisions and exceptional clarification
+## Automatic decisions and confirmation
 
-- MUST determine patch, minor, or major automatically from the requested change and repository evidence in normal cases.
+- Determine patch or minor bumps from the requested change and repository evidence in normal cases. Apply the confirmation requirement above to every major bump.
 - MUST NOT ask the operator merely because a component gains another digit or because the choice between patch and minor requires ordinary impact analysis.
-- Ask only when inspection leaves material, genuine uncertainty about whether a supported external compatibility boundary is broken and the answer would change the result to or from a major release.
+- If uncertainty about a supported external contract could change the decision between a major bump and a lower bump, explain the uncertainty and ask the developer or maintainer to decide before applying a version bump.
 - When no breaking contract exists, resolve remaining uncertainty without escalation by choosing the smallest level that accurately represents the observable change.
 
 ## Source of truth and synchronization
@@ -79,7 +81,8 @@ A large feature, extensive refactor, important release, changed file count, or m
 Before completion:
 
 1. Record the previous version and classify the release impact from the actual coherent change.
-2. Recalculate the new version component-wise and confirm no decimal carry occurred.
-3. Validate the authoritative version syntax and repository-specific version checks.
-4. Confirm required generated and duplicated surfaces match and no stale artifact name was introduced.
-5. Confirm any commit-message version exactly matches the staged authoritative version.
+2. For a major bump, record the explicit confirmation and the version it authorized.
+3. Recalculate the new version component-wise and confirm no decimal carry occurred.
+4. Validate the authoritative version syntax and repository-specific version checks.
+5. Confirm required generated and duplicated surfaces match and no stale artifact name was introduced.
+6. Confirm any commit-message version exactly matches the staged authoritative version.
